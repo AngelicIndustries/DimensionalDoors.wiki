@@ -1,0 +1,8 @@
+- [[Home]]
+- [[Loot]]
+- [[Dungeons]]
+- [[Blocks and items]]
+- [[Enchantments]]
+- [[Configuration]]
+- [[Commands]]
+- [[Compatibility]]
