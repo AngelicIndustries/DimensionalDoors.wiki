@@ -9,7 +9,7 @@ All of the following mods are optional.
 | Distant Horizons | Its far terrain is switched off while you are in Limbo's fog, and back on when you leave, since it ignores the fog. |
 | AngelLib | The hum of rifts, portals and Solid Static carries to its full range. |
 | Eyes in the Shadows | Its default config gives Limbo its own eyes. Fadeblooms count as a light for them by `Fadebloom Light`. |
-| Biomic, Natura, Twilight Forest, Aether Legacy, Netherlicious | Their doors and trapdoors have dimensional variants (`Door Variants`, `Trapdoor Variants`). |
+| Biomic, Natura, Twilight Forest, Aether Legacy, Netherlicious, Erebus, Witchery | Their doors and trapdoors have dimensional variants (`Door Variants`, `Trapdoor Variants`). |
 | Plant Mega Pack | Its doors have [dimensional variants](Blocks-and-items#door-variants). |
 | DragonAPI | It rewrites the Enderman code [Transcendent](Enchantments#transcendent) relies on; Transcendent works through DragonAPI's own Enderman event instead. |
 | Uralte Zauber | Its rift spells and spectral doors work through Dimensional Doors' API (see the README). |
