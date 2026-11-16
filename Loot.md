@@ -36,6 +36,10 @@ A plain `minecraft:enchanted_book` entry gives a random enchantment of any kind,
 
 Every damageable item drawn into a grave chest comes worn (30 to 90% damage), and half the time with one enchantment it could have, at level 1. Transcendent and Trepidation are never among them.
 
+With OpenBlocks installed, a grave chest that is a single plain chest standing on a solid block becomes an OpenBlocks grave holding the same loot (`OpenBlocks Graves`). Trapped chests, double chests and other containers stay chests. The grave faces the way the chest did and bears the name of a player who died in a pocket dimension, or of a Dimensional Doors author. Right-click it to read how they died. Dig it with a shovel to spill its loot on the ground.
+
+Unlike players' own graves, these never spawn skeletons or bats, never call up a storm when dug, and equip nobody.
+
 ## Defaults
 
 `dimensionalDungeonChest`, 6 draws:

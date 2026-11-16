@@ -84,6 +84,7 @@ See [[Loot]].
 | Option | Default | Effect |
 |---|---|---|
 | `Grave Chest Chance` | `17` | Percent of dungeon chests that are grave chests. |
+| `OpenBlocks Graves` | `true` | With OpenBlocks, grave chests that are single plain chests on a solid block become OpenBlocks graves (see [[Loot]]). |
 | `Loot Containers` | `minecraft:chest`, `minecraft:trapped_chest`, `etfuturum:barrel` | Containers filled with loot when a dungeon is built, by block name, if empty. |
 | `Enable Rift Blade Loot` | `true` | [Rift Blades](Blocks-and-items#rift-blade) in grave chests. |
 | `Enable Fabric of Reality Loot` | `true` | Fabric of Reality in dungeon chests. |
